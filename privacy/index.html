@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hush privacy policy</title>
+<meta name="description" content="How Hush handles your files and data.">
+<style>
+  :root {
+    --bg: #F6F4EF;
+    --text: #1A1D21;
+    --muted: #5B6168;
+    --accent: #1E5E57;
+    --rule: #DDD8CC;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0F1114;
+      --text: #E8E6E1;
+      --muted: #9AA0A6;
+      --accent: #6FC2B6;
+      --rule: #2A2E33;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  main { max-width: 680px; margin: 0 auto; padding: 48px 20px 80px; }
+  h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 4px; }
+  h2 { font-size: 1.2rem; margin: 40px 0 8px; padding-top: 24px; border-top: 1px solid var(--rule); }
+  p, li { margin: 0 0 12px; }
+  ul { padding-left: 22px; }
+  .meta { color: var(--muted); margin-bottom: 32px; }
+  a { color: var(--accent); }
+</style>
+</head>
+<body>
+<main>
+  <h1>Hush privacy policy</h1>
+  <p class="meta">Last updated 2 December 2026</p>
+
+  <p>Hush is a locked vault for your files. This page explains what happens to your data when you use it. In short: your files are encrypted on your phone, we never see them, and we don't run any servers that could.</p>
+
+  <h2>What we collect</h2>
+  <p>Nothing. Hush has no accounts with us, no analytics, no advertising and no crash reporting. The app never sends anything to the developer.</p>
+
+  <h2>Your files and your password</h2>
+  <ul>
+    <li>Everything you put in Hush is encrypted on your phone before it is stored. That includes the files, their names, folders, notes and thumbnails.</li>
+    <li>Your password never leaves your phone and is never stored. It is used only to unlock the key that protects your vault.</li>
+    <li>If you forget your password, your files can't be recovered by anyone, including us. This is on purpose.</li>
+    <li>Your vault lives in the app's private storage, which other apps can't read. Android's own app backup is turned off for Hush, so the vault isn't copied anywhere without your say.</li>
+  </ul>
+
+  <h2>Google Drive backup and sync</h2>
+  <p>If you turn on backup, Hush signs in with your Google account and saves encrypted copies of your vault in a hidden app folder in your own Google Drive. Only Hush can see that folder. It isn't visible in Drive and other apps can't open it.</p>
+  <ul>
+    <li>What goes there is already encrypted. Google stores it but can't read your files or their names.</li>
+    <li>Google can see what any storage service sees: how many files there are, how big they are, and when they change.</li>
+    <li>If you use Hush on more than one phone, each phone's name is stored there too, encrypted with the rest.</li>
+    <li>Hush asks only for access to its own app folder. It can't see the rest of your Drive.</li>
+  </ul>
+  <p>Your use of your Google account is also covered by <a href="https://policies.google.com/privacy">Google's privacy policy</a>.</p>
+
+  <h2>Sharing with people</h2>
+  <p>If you share a file with someone, Hush puts an encrypted copy in a "Hush shares" folder in your own Google Drive and makes it readable by link, so the other person's app can fetch it. To allow this, Hush asks for access to the files it creates in your Drive, and only those.</p>
+  <ul>
+    <li>Shared copies have random names. The real names exist only inside the encrypted data.</li>
+    <li>Only the person you shared with has the key, so anyone else who found the link would see scrambled data.</li>
+    <li>When a share ends or you remove it, Hush deletes the copy from your Drive the next time the app is open and online.</li>
+    <li>Adding a person means swapping codes (by QR code or text). A code holds a public key and the address of your encrypted postbox, and nothing else about you. The names you give your contacts stay inside your vault.</li>
+  </ul>
+
+  <h2>Camera, microphone and photos</h2>
+  <ul>
+    <li>The camera is used to take photos and videos straight into your vault, to scan documents and to scan contacts' QR codes. The microphone is used only to record sound for videos you take in the app.</li>
+    <li>Document scanning uses Google's on-device scanner from Google Play services. The scanned pages go straight into your vault.</li>
+    <li>Photo and video access is used only when you choose to hide items from your gallery. Hush encrypts them into the vault and then, if you agree, deletes the originals from your gallery.</li>
+  </ul>
+
+  <h2>Wrong-password protection</h2>
+  <p>Hush counts wrong password attempts on your phone. Depending on your settings it either makes you wait longer between tries or erases the vault on that phone. Erasing never touches your Drive backup. The count stays on the phone and is never sent anywhere.</p>
+
+  <h2>Deleting your data</h2>
+  <ul>
+    <li>Uninstalling Hush deletes the vault on that phone.</li>
+    <li>To delete your backup, remove Hush's data from Google Drive (Drive settings, then Manage apps, then Hush, then Delete hidden app data), or use Settings, then Backup, then Delete backup in Hush.</li>
+    <li>Shared copies sit in the "Hush shares" folder in your Drive and can be deleted there at any time.</li>
+  </ul>
+
+  <h2>Children</h2>
+  <p>Hush isn't aimed at children and doesn't knowingly collect anything from anyone, of any age.</p>
+
+  <h2>Changes to this policy</h2>
+  <p>If this policy changes, the new version will be posted on this page with a new date at the top.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about this policy: <a href="mailto:vault.hush@gmail.com">vault.hush@gmail.com</a></p>
+</main>
+</body>
+</html>
